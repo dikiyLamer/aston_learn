@@ -35,4 +35,9 @@ public class MutablePerson implements Cloneable {
             throw new AssertionError(e);
         }
     }
+
+    @Override
+    public String toString() {
+        return "MutablePerson{name='" + name + "', address=" + address + "}";
+    }
 }

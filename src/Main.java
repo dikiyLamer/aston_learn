@@ -6,8 +6,6 @@ import aston.first.Phone;
 import java.util.ArrayList;
 import java.util.List;
 
-//TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
-// click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
         int[] zips = {101000, 101001};
@@ -71,6 +69,5 @@ public class Main {
         System.out.println("\nДо immutable.person.address.phones[0].number: " + immutable.getPerson().getAddress().getPhones().get(0).getNumber());
         leaked.getAddress().getPhones().get(0).setNumber("leaked");
         System.out.println("\nПосле immutable.person.address.phones[0].number: " + immutable.getPerson().getAddress().getPhones().get(0).getNumber());
-
     }
 }

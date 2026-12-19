@@ -1,7 +1,6 @@
 package aston.first;
 
-import java.util.ArrayList;
-import java.util.List;
+import java.util.*;
 
 public class Address implements Cloneable {
     private String city;
@@ -24,7 +23,7 @@ public class Address implements Cloneable {
     }
 
     public void setCity(String city) {
-        this.city = city;
+        this.city = city == null ? "" : city;
     }
 
     public String getStreet() {
@@ -32,7 +31,7 @@ public class Address implements Cloneable {
     }
 
     public void setStreet(String street) {
-        this.street = street;
+        this.street = street == null ? "" : street;
     }
 
     public int[] getZipCodes() {
@@ -40,7 +39,7 @@ public class Address implements Cloneable {
     }
 
     public void setZipCodes(int[] zipCodes) {
-        this.zipCodes = zipCodes;
+        this.zipCodes = zipCodes == null ? new int[0] : zipCodes;
     }
 
     public String[] getTags() {
@@ -77,4 +76,13 @@ public class Address implements Cloneable {
             throw new AssertionError(e);
         }
     }
+
+    @Override
+    public String toString() {
+        return "Address{city='" + city + "', street='" + street +
+                "', zipCodes=" + Arrays.toString(zipCodes) +
+                ", tags=" + Arrays.toString(tags) +
+                ", phones=" + phones + "}";
+    }
+
 }

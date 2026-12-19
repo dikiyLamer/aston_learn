@@ -21,4 +21,9 @@ public final class ImmutablePerson {
     public Address getAddress() {
         return person.getAddress().clone();
     }
+
+    @Override
+    public String toString() {
+        return "ImmutablePerson{name='" + getName() + "', address=" + getAddress() + "}";
+    }
 }

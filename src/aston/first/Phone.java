@@ -5,12 +5,15 @@ public class Phone implements Cloneable {
     private boolean isActive;
 
     public Phone(String number, boolean isActive) {
-        this.number = number;
-        this.isActive = isActive;
+        setNumber(number);
+        setActive(isActive);
     }
 
     public String getNumber() { return number; }
-    public void setNumber(String number) { this.number = number; }
+
+    public void setNumber(String number) {
+        this.number = number == null ? "" : number;
+    }
 
     public boolean isActive() { return isActive; }
     public void setActive(boolean active) { isActive = active; }
@@ -22,5 +25,10 @@ public class Phone implements Cloneable {
         } catch (CloneNotSupportedException e) {
             throw new AssertionError(e);
         }
+    }
+
+    @Override
+    public String toString() {
+        return "Phone{number='" + number + "', isActive=" + isActive + "}";
     }
 }
