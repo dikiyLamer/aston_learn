@@ -1,0 +1,107 @@
+[
+  {
+    "name": "Иванов",
+    "books": [
+      {
+        "title": "Java Programming",
+        "author": "Gosling",
+        "pages": 500,
+        "year": 2005
+      },
+      {
+        "title": "Clean Code",
+        "author": "Martin",
+        "pages": 400,
+        "year": 2008
+      },
+      {
+        "title": "Effective Java",
+        "author": "Bloch",
+        "pages": 350,
+        "year": 2018
+      },
+      {
+        "title": "Design Patterns",
+        "author": "GoF",
+        "pages": 395,
+        "year": 1994
+      },
+      {
+        "title": "Refactoring",
+        "author": "Fowler",
+        "pages": 430,
+        "year": 2012
+      }
+    ]
+  },
+  {
+    "name": "Петров",
+    "books": [
+      {
+        "title": "Spring in Action",
+        "author": "Walls",
+        "pages": 450,
+        "year": 2018
+      },
+      {
+        "title": "Java Concurrency",
+        "author": "Goetz",
+        "pages": 380,
+        "year": 2006
+      },
+      {
+        "title": "Head First Java",
+        "author": "Sierra",
+        "pages": 600,
+        "year": 2005
+      },
+      {
+        "title": "Thinking in Java",
+        "author": "Eckel",
+        "pages": 1200,
+        "year": 1998
+      },
+      {
+        "title": "Core Java",
+        "author": "Horstmann",
+        "pages": 900,
+        "year": 2017
+      }
+    ]
+  },
+  {
+    "name": "Сидоров",
+    "books": [
+      {
+        "title": "Algorithms",
+        "author": "Sedgewick",
+        "pages": 650,
+        "year": 2011
+      },
+      {
+        "title": "Data Structures",
+        "author": "Weiss",
+        "pages": 500,
+        "year": 2012
+      },
+      {
+        "title": "Intro to Algorithms",
+        "author": "Cormen",
+        "pages": 1300,
+        "year": 2009
+      },
+      {
+        "title": "Pragmatic Programmer",
+        "author": "Thomas",
+        "pages": 350,
+        "year": 1999
+      },
+      {
+        "title": "Code Complete",
+        "author": "McConnell",
+        "pages": 900,
+        "year": 2004
+      }
+    ]
+  }
+]
