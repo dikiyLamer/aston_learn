@@ -4,23 +4,19 @@ import com.fasterxml.jackson.core.type.TypeReference;
 import com.fasterxml.jackson.databind.ObjectMapper;
 
 import java.io.IOException;
-import java.nio.file.Path;
-import java.nio.file.Paths;
+import java.net.URL;
 import java.util.Comparator;
 import java.util.List;
 
 
 public class Main {
     public static void main(String[] args) {
-        Path path = Paths.get("students.json");
+        URL resourceUrl = Main.class.getClassLoader().getResource("students.json");
         ObjectMapper mapper = new ObjectMapper();
         List<Student> students;
 
         try {
-            students = mapper.readValue(
-                    path.toFile(),
-                    new TypeReference<List<Student>>() {}
-            );
+            students = mapper.readValue(resourceUrl, new TypeReference<List<Student>>() {});
         } catch (IOException e) {
             System.err.println("Ошибка чтения файла: " + e.getMessage());
             return;

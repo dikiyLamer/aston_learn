@@ -38,6 +38,12 @@
     "name": "Петров",
     "books": [
       {
+        "title": "Algorithms",
+        "author": "Sedgewick",
+        "pages": 650,
+        "year": 2011
+      },
+      {
         "title": "Spring in Action",
         "author": "Walls",
         "pages": 450,
